@@ -1,0 +1,224 @@
+
+/* DISEÑO DEL SISTEMA SCRAA */
+
+/* Colores principales */
+:root {
+    --verde: #28745B;
+    --amarillo: #E8A83E;
+    --rojo: #C94C4C;
+    --fondo: #F4F7F5;
+    --blanco: #FFFFFF;
+    --texto: #293B34;
+    --borde: #D9E2DC;
+}
+
+/* Configuración general */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* Encabezado */
+.encabezado {
+    background: var(--verde);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* Menú de navegación */
+nav {
+    background: #205B48;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background: var(--amarillo);
+    color: var(--texto);
+}
+
+/* Contenido */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background: var(--blanco);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+section h2 {
+    color: var(--verde);
+}
+
+/* Botones */
+.btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    margin: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-primario {
+    background: var(--verde);
+    color: white;
+}
+
+.btn-secundario {
+    background: var(--amarillo);
+    color: var(--texto);
+}
+
+.btn-peligro {
+    background: var(--rojo);
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--texto);
+    outline-offset: 3px;
+}
+
+/* Campos del formulario */
+.grupo-campo {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input, select {
+    padding: 11px;
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--verde);
+    box-shadow: 0 0 5px #28745B66;
+}
+
+/* Tarjetas de animales */
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta {
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    border: 1px solid var(--borde);
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.tarjeta h3 {
+    color: var(--verde);
+}
+
+/* Etiquetas de urgencia */
+.badge {
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.badge-alta {
+    background: #FCE1E1;
+    color: #922D2D;
+}
+
+.badge-media {
+    background: #FFF0CE;
+    color: #855500;
+}
+
+.badge-baja {
+    background: #DDF3E5;
+    color: #24633D;
+}
+
+/* Alertas */
+.alerta {
+    padding: 12px;
+    border-radius: 6px;
+    margin: 12px 0;
+}
+
+.alerta-alta {
+    background: #FCE1E1;
+    border-left: 5px solid var(--rojo);
+}
+
+.alerta-media {
+    background: #FFF0CE;
+    border-left: 5px solid var(--amarillo);
+}
+
+.alerta-baja {
+    background: #DDF3E5;
+    border-left: 5px solid var(--verde);
+}
+
+/* Pie de página */
+.pie-pagina {
+    background: #205B48;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
