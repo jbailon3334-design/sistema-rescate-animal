@@ -6,16 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Formulario para registrar nuevos rescates de animales.">
     <title>SCRAA - Reportar rescate</title>
+    <link rel="stylesheet" href="ui-kit/style.css">
 </head>
 <body>
 
-    <header>
+    <header class="encabezado">
         <h1>SCRAA</h1>
         <p>Sistema de Control de Rescate y Adopción Animal</p>
+        <p>Protegiendo vidas y promoviendo la adopción responsable.</p>
     </header>
 
     <nav aria-label="Menú principal">
-        <ul>
+        <ul class="menu-enlaces">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="reportar.html" aria-current="page">Reportar rescate</a></li>
             <li><a href="rescates.html">Casos de rescate</a></li>
@@ -23,20 +25,20 @@
     </nav>
 
     <main>
-        <section>
+        <section class="tarjeta">
             <h2>Registro de un nuevo rescate</h2>
             <p>Complete el siguiente formulario para registrar un animal rescatado.</p>
 
             <form action="#" method="post">
 
-                <div>
-                    <label for="tituloCaso">Título del caso o nombre provisional:</label>
-                    <input type="text" id="tituloCaso" name="tituloCaso" required>
+                <div class="grupo-campo">
+                    <label for="nuevo-titulo-caso">Título del caso o nombre provisional:</label>
+                    <input type="text" id="nuevo-titulo-caso" name="tituloCaso" required>
                 </div>
 
-                <div>
-                    <label for="categoria">Categoría del animal:</label>
-                    <select id="categoria" name="categoria" required>
+                <div class="grupo-campo">
+                    <label for="nueva-categoria">Categoría del animal:</label>
+                    <select id="nueva-categoria" name="categoria" required>
                         <option value="">Seleccione una categoría</option>
                         <option value="perros">Perros</option>
                         <option value="gatos">Gatos</option>
@@ -44,32 +46,32 @@
                     </select>
                 </div>
 
-                <fieldset>
+                <fieldset class="grupo-campo">
                     <legend>Nivel de urgencia:</legend>
 
-                    <input type="radio" id="alta" name="urgencia" value="alta" required>
-                    <label for="alta">Alta</label>
+                    <input type="radio" id="urgencia-alta" name="urgencia" value="alta" required>
+                    <label for="urgencia-alta">Alta</label>
 
-                    <input type="radio" id="media" name="urgencia" value="media">
-                    <label for="media">Media</label>
+                    <input type="radio" id="urgencia-media" name="urgencia" value="media">
+                    <label for="urgencia-media">Media</label>
 
-                    <input type="radio" id="baja" name="urgencia" value="baja">
-                    <label for="baja">Baja</label>
+                    <input type="radio" id="urgencia-baja" name="urgencia" value="baja">
+                    <label for="urgencia-baja">Baja</label>
                 </fieldset>
 
-                <div>
-                    <label for="descripcion">Descripción del estado del animal encontrado:</label>
-                    <textarea id="descripcion" name="descripcion" rows="5" required></textarea>
+                <div class="grupo-campo">
+                    <label for="nueva-descripcion">Descripción del estado del animal encontrado:</label>
+                    <textarea id="nueva-descripcion" name="descripcion" rows="5" required></textarea>
                 </div>
 
-                <button type="submit">Registrar rescate</button>
-                <button type="reset">Limpiar formulario</button>
+                <button class="btn btn-primario" type="submit">Registrar rescate</button>
+                <button class="btn btn-secundario" type="reset">Limpiar formulario</button>
 
             </form>
         </section>
     </main>
 
-    <footer>
+    <footer class="pie-pagina">
         <p>Sistema de Control de Rescate y Adopción Animal (SCRAA)</p>
         <p>Universidad Técnica de Manabí</p>
         <p>Copyright © 2026 - Todos los derechos reservados.</p>

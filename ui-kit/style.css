@@ -228,3 +228,65 @@ input:focus, select:focus {
         margin: 5px 0;
     }
 }
+/* ACTIVIDAD 6: DISEÑO ADAPTABLE */
+
+/* Menú de navegación flexible */
+.menu-enlaces {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Distribución adaptable del contenido */
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Imágenes y tablas adaptables */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Adaptación para tabletas */
+@media (max-width: 768px) {
+    main {
+        width: 95%;
+    }
+
+    .menu-enlaces {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .contenedor-tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+    .contenedor-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    section {
+        padding: 15px;
+    }
+}
