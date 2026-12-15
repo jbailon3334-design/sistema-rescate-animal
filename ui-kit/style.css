@@ -3,14 +3,20 @@
 
 /* Colores principales */
 :root {
-    --verde: #28745B;
-    --amarillo: #E8A83E;
-    --rojo: #C94C4C;
+    --primario: #28745B;
+    --secundario: #E8A83E;
+    --exito: #34845B;
+    --error: #C94C4C;
+    --advertencia: #E8A83E;
     --fondo: #F4F7F5;
     --blanco: #FFFFFF;
     --texto: #293B34;
     --borde: #D9E2DC;
+    --verde: var(--primario);
+--amarillo: var(--secundario);
+--rojo: var(--error);
 }
+ 
 
 /* Configuración general */
 * {
